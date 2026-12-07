@@ -48,7 +48,7 @@ jobs:
           fi
 
       - name: Build unsigned ipa
-        run: ./scripts/build-ipa.sh
+        run: bash scripts/build-ipa.sh
 
       - name: Upload unsigned artifact
         uses: actions/upload-artifact@v4
