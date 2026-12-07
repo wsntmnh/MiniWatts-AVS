@@ -47,6 +47,9 @@ jobs:
             exit 1
           fi
 
+      - name: Restore script permissions
+        run: chmod +x scripts/*.sh
+
       - name: Build unsigned ipa
         run: bash scripts/build-ipa.sh
 
